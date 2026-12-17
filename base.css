@@ -1,0 +1,118 @@
+/* base.css — reusable across any page */
+:root {
+  --pitch-dark: #0f291e;
+  --pitch-green: #1b6b3a;
+  --pitch-accent: #2ecc71;
+  --bg-light: #f4f7f5;
+  --card-bg: #ffffff;
+  --text-main: #1a2421;
+  --text-muted: #5c6b66;
+  --border-color: #dce5e0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+img,
+iframe,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+header {
+  background-color: var(--pitch-dark);
+  border-bottom: 3px solid var(--pitch-accent);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--pitch-accent);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.nav-links a {
+  color: #e4efe9;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--pitch-accent);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1rem, 3vw, 1.5rem);
+}
+
+footer {
+  background-color: var(--pitch-dark);
+  color: #dce7e1;
+  padding: 2rem 1.25rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    width: 100%;
+    gap: 0.4rem;
+  }
+}

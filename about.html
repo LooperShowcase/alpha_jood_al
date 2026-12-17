@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin & Contact Info | PitchKit Store</title>
+    <link rel="stylesheet" href="about.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Pitch<span>Kit</span> Jerseys</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Jerseys</a>
+        <a href="admin.html" class="active">Admin & Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="page-title">
+        <h1>Store Admin & Contact Information</h1>
+        <p>
+          Manage store contact channels, support details, and jersey inventory
+          overview.
+        </p>
+      </div>
+
+      <div class="admin-grid">
+        <!-- Left Column: Admin Profile & Direct Contact -->
+        <section class="card admin-profile">
+          <div class="avatar">JA</div>
+          <span class="badge">Store Administrator</span>
+          <h2>Joud Abolil</h2>
+          <p class="admin-role">Head of Jersey Operations & Customer Support</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <span class="info-label">Phone / WhatsApp</span>
+              <span class="info-value"
+                ><a href="tel:+15552349876">+1 (555) 234-9876</a></span
+              >
+            </div>
+            <div class="info-item">
+              <span class="info-label">Admin Email</span>
+              <span class="info-value"
+                ><a href="mailto:joud.abolil@pitchkitstore.com"
+                  >joud.abolil@pitchkitstore.com</a
+                ></span
+              >
+            </div>
+            <div class="info-item">
+              <span class="info-label">Orders Support</span>
+              <span class="info-value"
+                ><a href="mailto:orders@pitchkitstore.com"
+                  >orders@pitchkitstore.com</a
+                ></span
+              >
+            </div>
+            <div class="info-item">
+              <span class="info-label">Instagram</span>
+              <span class="info-value">@pitchkit.jerseys</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Store Location</span>
+              <span class="info-value">10 Stadium Way, Suite 4</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Support Hours</span>
+              <span class="info-value">Mon–Sat, 9:00 AM – 7:00 PM</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Column: Store Quick Stats & Editable Contact Details -->
+        <section class="card">
+          <div class="stats-row">
+            <div class="stat-box">
+              <span>Jerseys Listed</span>
+              <strong>48</strong>
+            </div>
+            <div class="stat-box">
+              <span>Pending Orders</span>
+              <strong>12</strong>
+            </div>
+            <div class="stat-box">
+              <span>Store Status</span>
+              <strong>Open</strong>
+            </div>
+          </div>
+
+          <h3 class="section-heading">Update Admin Contact Information</h3>
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="admin-name">Admin Full Name</label>
+                <input
+                  type="text"
+                  id="admin-name"
+                  name="admin_name"
+                  value="Joud Abolil"
+                />
+              </div>
+              <div class="form-group">
+                <label for="admin-phone">Phone / WhatsApp Number</label>
+                <input
+                  type="tel"
+                  id="admin-phone"
+                  name="admin_phone"
+                  value="+1 (555) 234-9876"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="admin-email">Primary Email</label>
+                <input
+                  type="email"
+                  id="admin-email"
+                  name="admin_email"
+                  value="joud.abolil@pitchkitstore.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="support-hours">Working Hours</label>
+                <input
+                  type="text"
+                  id="support-hours"
+                  name="support_hours"
+                  value="Mon–Sat, 9:00 AM – 7:00 PM"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="store-address">Warehouse / Pickup Address</label>
+              <input
+                type="text"
+                id="store-address"
+                name="store_address"
+                value="10 Stadium Way, Suite 4"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="admin-note"
+                >Customer Notice (Custom Name/Number Printing Info)</label
+              >
+              <textarea id="admin-note" rows="3">
+Custom player name & number printing takes 1–2 extra business days. Contact Joud Abolil via WhatsApp for bulk team orders.</textarea
+              >
+            </div>
+
+            <button type="submit" class="btn-save">Save Changes</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 PitchKit Football Jerseys Store | Managed by Joud Abolil
+    </footer>
+  </body>
+</html>
